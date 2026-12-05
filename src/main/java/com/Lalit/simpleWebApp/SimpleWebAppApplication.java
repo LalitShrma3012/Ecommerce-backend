@@ -9,4 +9,6 @@ public class SimpleWebAppApplication {
 	public static void main(String[] args) {
 		SpringApplication.run(SimpleWebAppApplication.class, args);
 	}
+
+
 }
