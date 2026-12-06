@@ -15,7 +15,6 @@ import java.util.NoSuchElementException;
 
 @RestController
 @RequestMapping("/api")
-@CrossOrigin
 public class ProductController {
 
     @Autowired
