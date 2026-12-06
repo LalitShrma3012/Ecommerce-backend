@@ -10,8 +10,8 @@ public class CorsConfig implements WebMvcConfigurer {
     public void addCorsMappings(CorsRegistry registry) {
         registry.addMapping("/**")
                 .allowedOrigins(
-                        "https://frontendecommerce-alpha.vercel.app",
-                        "http://localhost:5173")
+                        "https://vercel.com/abcd-530f/frontend_ecommerce_v2"
+                    )
                 .allowedMethods("GET", "POST", "PUT", "DELETE", "OPTIONS")
                 .allowedHeaders("*");
     }
